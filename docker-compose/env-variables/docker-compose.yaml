@@ -1,0 +1,12 @@
+version: "3.0"
+
+services:
+  ubuntu:
+    image: ubuntu:latest
+    command: "env"
+    env_file:
+      - app.env
+    environment:
+      - app.name=production-app
+      - service.url=google.com
+      - input=56
